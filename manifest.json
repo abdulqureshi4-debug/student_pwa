@@ -1,0 +1,8 @@
+{
+  "name": "Student PWA",
+  "short_name": "Student",
+  "start_url": "login.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff"
+}
